@@ -7,7 +7,6 @@
 # Data directories
 raw_data/
 processed_data/segments/
-*.parquet
 
 # Python
 __pycache__/
